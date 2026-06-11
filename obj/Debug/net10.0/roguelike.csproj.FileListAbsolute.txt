@@ -1,0 +1,15 @@
+E:\Code\repos\roguelike\bin\Debug\net10.0\roguelike.exe
+E:\Code\repos\roguelike\bin\Debug\net10.0\roguelike.deps.json
+E:\Code\repos\roguelike\bin\Debug\net10.0\roguelike.runtimeconfig.json
+E:\Code\repos\roguelike\bin\Debug\net10.0\roguelike.dll
+E:\Code\repos\roguelike\bin\Debug\net10.0\roguelike.pdb
+E:\Code\repos\roguelike\obj\Debug\net10.0\roguelike.GeneratedMSBuildEditorConfig.editorconfig
+E:\Code\repos\roguelike\obj\Debug\net10.0\roguelike.AssemblyInfoInputs.cache
+E:\Code\repos\roguelike\obj\Debug\net10.0\roguelike.AssemblyInfo.cs
+E:\Code\repos\roguelike\obj\Debug\net10.0\roguelike.csproj.CoreCompileInputs.cache
+E:\Code\repos\roguelike\obj\Debug\net10.0\roguelike.sourcelink.json
+E:\Code\repos\roguelike\obj\Debug\net10.0\roguelike.dll
+E:\Code\repos\roguelike\obj\Debug\net10.0\refint\roguelike.dll
+E:\Code\repos\roguelike\obj\Debug\net10.0\roguelike.pdb
+E:\Code\repos\roguelike\obj\Debug\net10.0\roguelike.genruntimeconfig.cache
+E:\Code\repos\roguelike\obj\Debug\net10.0\ref\roguelike.dll
